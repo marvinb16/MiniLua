@@ -1,4 +1,4 @@
-// MiniLua for a timberborn Mod i'm working on - marvinb
+// MiniLua for a Timberborn mod in development - marvinb
 // No external dependencies! No more moonscript dll
 // Supports:
 // Variables (local + global), if/elseif/else, while, repeat/until,
